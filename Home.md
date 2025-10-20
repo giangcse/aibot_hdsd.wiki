@@ -11,6 +11,8 @@
 > 4. [Quản lý trợ lý AI](https://drive.google.com/file/d/1cfrCqx8gxvJCrFbBHboIqB0JfLu4JV8S/view?usp=drive_link)
 > 5. [Kho tri thức](https://drive.google.com/file/d/19PdMMkv8qpBv43Dgq2-VqmglzmCRUImu/view?usp=drive_link)
 
+<img width="256" height="256" alt="drive" src="https://github.com/user-attachments/assets/06b25d1b-61c3-4ef7-b018-a29c8ec9744f" />
+
 * Các câu hỏi thường gặp [FAQs](https://github.com/giangcse/aibot_hdsd/wiki/FAQs)
 
 * Cài đặt ứng dụng trên thiết bị di động
